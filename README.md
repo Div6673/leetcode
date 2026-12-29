@@ -7,10 +7,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/Div6673/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
+| [1539-kth-missing-positive-number](https://github.com/Div6673/leetcode/tree/main/1539-kth-missing-positive-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/Div6673/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
+| [1539-kth-missing-positive-number](https://github.com/Div6673/leetcode/tree/main/1539-kth-missing-positive-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
