@@ -9,12 +9,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0410-split-array-largest-sum](https://github.com/Div6673/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Div6673/leetcode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/Div6673/leetcode/tree/main/1539-kth-missing-positive-number/) | Easy |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/Div6673/leetcode/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/Div6673/leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Div6673/leetcode/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/Div6673/leetcode/tree/main/1539-kth-missing-positive-number/) | Easy |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/Div6673/leetcode/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
