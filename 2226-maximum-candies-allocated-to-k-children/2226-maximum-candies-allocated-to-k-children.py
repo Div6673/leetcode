@@ -14,7 +14,7 @@ class Solution:
         if sum(candies)<k:
             return 0
         low = 1
-        high = sum(candies)//k
+        high = max(candies)
         while low<=high:
             mid = (low+high)//2
             if self.function(candies,mid,k)>=k:
